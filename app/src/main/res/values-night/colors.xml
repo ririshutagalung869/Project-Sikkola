@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Night Theme Eye Care (Deep & Relaxing) -->
+    <color name="primary_green">#1B4332</color>
+    <color name="secondary_green">#2D6A4F</color>
+    <color name="accent_gold">#B08968</color>
+    <color name="bg_light">#081C15</color>
+    <color name="text_dark">#D8F3DC</color>
+    <color name="text_muted">#95D5B2</color>
+
+    <color name="card_bg">#143628</color>
+    <color name="input_bg">#1B4332</color>
+</resources>
